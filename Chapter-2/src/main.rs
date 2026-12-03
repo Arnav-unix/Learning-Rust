@@ -1,8 +1,8 @@
 fn main() {
-    // Arrays
+    // ////////////////// Arrays
     //
     // Structure:
-    // let variable: [type; size] = [value, value, val...]
+    // let variable: [type; size] = [val1, val2, val3...]
     //
     // note: the actual size must match the written size,
     // all of the types must also match the written type.
@@ -20,7 +20,7 @@ fn main() {
     // printing specific index
     println!("But a Banana is a {}", y[1]);
 
-    // Tuples
+    // ///////////////// Tuples
     //
     // Structure:
     // let variable: (type1, type2, type3...) = (val1, val2, val3);
@@ -30,4 +30,20 @@ fn main() {
 
     println!("String: {:?}", a);
     println!("&str {:?}", b);
+    println!("he is {}", a.2);
+
+    // ////////////////  Slices
+    //
+    // Structure:
+    // let variable: &[type] = &[val1, val2, val3...]
+
+    let c: &[i32] = &[5, 10, 15, 20, 25];
+    let d: &[&str] = &["Cpu", "Psu", "Motherboard"];
+    let e: &[&String] = &[&"Ram".to_string(), &"Cpu".to_string(), &"SSD".to_string()];
+
+    println!("number slice: {:?}", c);
+    println!("number slice: {:?}", d);
+    println!("number slice: {:?}", e);
+
+    // tired writing so some shits are left out
 }
